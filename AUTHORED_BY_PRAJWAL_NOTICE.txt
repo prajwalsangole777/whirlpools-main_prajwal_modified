@@ -1,0 +1,2 @@
+This repository has been forked and modified by Prajwal Sangole (2025-09-19).
+Original authors and license statements remain in the code and LICENSE files.
